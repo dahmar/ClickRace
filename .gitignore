@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Roblox place files (binary and XML)
+*.rbxl
+*.rbxlx
+
+# Roblox Studio lock files
+*.lock
+
+# Rojo / build output
+build/
+out/
+.sourcemap.json
+sourcemap.json
